@@ -1,0 +1,13 @@
+{
+  "name": "node_js",
+  "version": "1.0.0",
+  "description": "my first Node JS app",
+  "license": "ISC",
+  "author": "Daniel",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "start",
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #00ff41;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    padding: 2rem;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    gap: 1.5rem;
+    border-bottom: 2px solid #00ff41;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+nav a {
+    color: #00ff41;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 3rem 0;
+    border-bottom: 2px dashed #00ff41;
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    font-size: 16px;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    color: #aaaaaa;
+    margin-bottom: 1.5rem;
+    font-size: 10px;
+}
+
+/* BUTTONS */
+button {
+    background: #00ff41;
+    color: #0a0a0a;
+    border: none;
+    padding: 10px 20px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0a0a0a;
+    color: #00ff41;
+    border: 2px solid #00ff41;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    border: 2px solid #00ff41;
+    padding: 1.5rem;
+    flex: 1;
+    min-width: 150px;
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 10px;
+}
+
+.card p {
+    color: #aaaaaa;
+    font-size: 8px;
+    line-height: 2;
+}
+
+/* CONTACT FORM */
+.contact {
+    border: 2px solid #00ff41;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.contact h2 {
+    font-size: 12px;
+    margin-bottom: 1rem;
+}
+
+.contact input {
+    display: block;
+    width: 100%;
+    background: #0a0a0a;
+    border: 1px solid #00ff41;
+    color: #00ff41;
+    padding: 10px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    margin-bottom: 1rem;
+}
+
+.contact input::placeholder {
+    color: #444444;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    border-top: 2px solid #00ff41;
+    padding-top: 1rem;
+    color: #555555;
+    font-size: 8px;
+}
