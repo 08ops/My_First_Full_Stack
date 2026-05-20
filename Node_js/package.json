@@ -1,13 +1,21 @@
 {
-  "name": "node_js",
+  "name": "myfirstfullstack",
   "version": "1.0.0",
-  "description": "my first Node JS app",
-  "license": "ISC",
-  "author": "Daniel",
-  "type": "module",
+  "description": "",
   "main": "server.js",
   "scripts": {
-    "test": "start",
-    "start": "node server.js"
-  }
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/08ops/My_First_Full_Stack.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/08ops/My_First_Full_Stack/issues"
+  },
+  "homepage": "https://github.com/08ops/My_First_Full_Stack#readme"
 }
