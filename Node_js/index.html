@@ -3,47 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Retro Page</title>
+    <title>Retro Shop</title>
 </head>
 <body>
 
     <nav>
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
+        <a href="#">Shop Home</a>  
+        <a href="#">Cart (0)</a> | 
+        <a href="#">Support</a>
+        <a href="about.html">About Us</a>
     </nav>
 
+    <hr>
+
     <section class="hero">
-        <h1>Welcome to My Page</h1>
-        <p>A simple retro-styled website.</p>
-        <button>Click Me</button>
+        <h1>Retro Loot Shop</h1>
+        <p>Grab high-quality vintage hardware and gear before stock runs out!</p>
     </section>
 
+    <hr>
+
+    <!-- Renders exactly 3 product images and details -->
     <section class="cards">
+        
+        <!-- Product 1 -->
         <div class="card">
-            <h3>HTML</h3>
-            <p>Structure of the page</p>
+            <img src="https://picsum.photos/id/48/200/200" alt="Classic CRT Monitor" width="200" height="200" />
+            <h3>Classic CRT Monitor</h3>
+            <p>14-inch heavy glass display with authentic flickering aesthetic.</p>
+            <p><strong>Price: $149.99</strong></p>
+            <button type="button">Add to Cart</button>
         </div>
+        
+        <br><br>
+        
+        <!-- Product 2 -->
         <div class="card">
-            <h3>CSS</h3>
-            <p>Styling and layout</p>
+            <img src="https://picsum.photos/id/160/200/200" alt="Mechanical Keyboard" width="200" height="200" />
+            <h3>Clicky Keyboard</h3>
+            <p>Genuine mechanical switches for maximum typing noise.</p>
+            <p><strong>Price: $89.95</strong></p>
+            <button type="button">Add to Cart</button>
         </div>
+        
+        <br><br>
+        
+        <!-- Product 3 -->
         <div class="card">
-            <h3>JavaScript</h3>
-            <p>Behaviour and logic</p>
+            <img src="https://picsum.photos/id/250/200/200" alt="Retro Audio Cassette Player" width="200" height="200" />
+            <h3>Lo-Fi Cassette Deck</h3>
+            <p>Portable analog audio player. Perfect for mixed tapes.</p>
+            <p><strong>Price: $45.00</strong></p>
+            <button type="button">Add to Cart</button>
         </div>
+
     </section>
+
+    <hr>
 
     <section class="contact">
-        <h2>Send a Message</h2>
-        <input type="text" placeholder="Your name" />
-        <input type="text" placeholder="Your message" />
-        <button>Send</button>
+        <h2>Order Inquiries</h2>
+        <form>
+            <p>
+                <label>Your email address:</label><br>
+                <input type="email" placeholder="name@example.com" />
+            </p>
+            <p>
+                <label>Which item are you asking about?</label><br>
+                <input type="text" placeholder="Item name" />
+            </p>
+            <button type="submit">Submit Ticket</button>
+        </form>
     </section>
 
+    <hr>
+
     <footer>
-        <p>Built with Node.js + HTML + CSS</p>
+        <p>Built with HTML &copy; 2026 RetroLoot Inc.</p>
     </footer>
+    <link rel="stylesheet" href="style.css">
 
 </body>
 </html>
