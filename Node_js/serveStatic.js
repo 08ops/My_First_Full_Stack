@@ -1,6 +1,7 @@
 import path from 'node:path'
 import fs from 'node:fs/promises'
 import { sendResponse } from './sendResponse.js'
+import { getComponent } from './utils/getComponet.js'
 
 
 export async function serveStatic(res, req,baseDir){
@@ -15,5 +16,4 @@ export async function serveStatic(res, req,baseDir){
         console.error('Error reading file:', err)
         sendResponse(res, 404, 'text/plain', 'Not Found')
     }
-
 }
